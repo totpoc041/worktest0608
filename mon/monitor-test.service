@@ -1,0 +1,9 @@
+[Unit]
+Description=Monitor 'test' process status and report to API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/monitor-test.sh
+Restart=on-failure
